@@ -6,6 +6,6 @@
       "main": true
     }
   },
-  "installCommand": "npm install --no-audit --no-fund",
+  "installCommand": "bash scripts/install-core.sh",
   "buildCommand": "node -e \"const fs=require('fs');const p='lib/cisc-section-library-v05.ts';const s=fs.readFileSync(p,'utf8');fs.writeFileSync(p,s.replace(/diaphhragms/g,'diaphragms'));\" && next build"
 }

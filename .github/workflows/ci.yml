@@ -10,10 +10,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+      - name: Install pinned private Core and dependencies
+        env:
+          LINKOTEQ_CORE_READ_TOKEN: ${{ secrets.LINKOTEQ_CORE_READ_TOKEN }}
+        run: bash scripts/install-core.sh
       - run: npm test
       - run: npm run typecheck
       - run: npm run build

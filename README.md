@@ -1,6 +1,6 @@
 # Linkoteq Design System Compliance
 
-All global navigation, logo, product menu and design tokens MUST comply with the [Linkoteq Platform Design System Contract](https://github.com/dehghoon/Main-website/blob/design/skyciv-inspired-platform-refresh-20261111/contracts/platform-design-system-v1.md).
+All global navigation, logo, product menu and design tokens MUST comply with the [Linkoteq Platform Design System Contract](https://github.com/Linko-teq/Main-website/blob/design/skyciv-inspired-platform-refresh-20261111/contracts/platform-design-system-v1.md).
 
 Canonical CSS: `https://linkoteq.com/design-system/linkoteq-shell-v1.css` (publish Main-website first).
 Canonical logo: `https://linkoteq.com/linko-logo-final.svg`.
